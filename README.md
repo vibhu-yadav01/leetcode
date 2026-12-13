@@ -395,4 +395,8 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/vibhu-yadav01/leetcode/tree/master/0523-continuous-subarray-sum) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/vibhu-yadav01/leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
